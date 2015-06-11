@@ -3,7 +3,7 @@
 ===========================================-
 
 ##Prerequisites
-###Tomcat7 install
+####Tomcat7 install
 
 `sudo apt-get install tomcat7`  
 `sudo apt-get install tomcat7-docs tomcat7-admin`
@@ -14,12 +14,12 @@ Download OrientDB from http://orientdb.com/ .
 _Note:_
 You will need previous version 1.7.9.
 
-###Create user for OrientDB
+####Create user for OrientDB
 <code>
 sudo useradd -d /opt/orientdb -M -r -s /bin/false -U orientdb
 </code>
 
-###Set up OrinetDB
+####Install OrinetDB
 `sudo unzip orientdb-community-1.7.9.zip -d /opt`  
 `cd /opt`  
 `sudo ln -s orientdb-community-1.7.9 orientdb`  
@@ -28,14 +28,62 @@ sudo useradd -d /opt/orientdb -M -r -s /bin/false -U orientdb
 `sudo chmod 775 /opt/orientdb/log`  
 `sudo chmod g+x /opt/orientdb/bin/*.sh`  
 
-###Modify config file
-'sudo vi /opt/orientdb/config/orientdb-server-config.xml'  
+####Modify config file
+`sudo vi /opt/orientdb/config/orientdb-server-config.xml`  
 
 Add the following line in "\<users\>" section.
 
-'\<user name="admin" password="admin" resources="*"/>'  
+`<user name="admin" password="admin" resources="*"/>`  
+
+####Modify init file
+`sudo cp /opt/orientdb/bin/orientdb.sh /etc/init.d/`  
+`sudo sed -i "s|YOUR_ORIENTDB_INSTALLATION_PATH|/opt/orientdb|;s|USER_YOU_WANT_ORIENTDB_RUN_WITH|orientdb|" /etc/init.d/orientdb.sh`  
+`sudo vi /etc/init.d/orientdb.sh`  
+
+Edit as follows:  
+`  #su -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./server.sh 1>../log/orientdb.log 2>../log/orientdb.err &" - $ORIENTDB_USER`  
+`  sudo -u $ORIENTDB_USER sh -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./server.sh 1>../log/orientdb.log 2>../log/orientdb.err &"`  
+`  #su -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./shutdown.sh 1>>../log/orientdb.log 2>>../log/orientdb.err &" - $ORIENTDB_USER`  
+`  sudo -u $ORIENTDB_USER sh -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./shutdown.sh 1>>../log/orientdb.log 2>>../log/orientdb.err &"`  
+
+####Set up OrientDB
+`sudo /etc/init.d/orientdb.sh start`  
+`sudo /etc/init.d/orientdb.sh status`  
+`sudo /opt/orientdb/bin/console.sh`  
+`  orientdb> create database remote:127.0.0.1/of-patch admin admin plocal`  
+★IPを書く箇所はどう書く？  
+`　orientdb> disconnect`  
+`  orientdb> connect remote:192.168.56.101/of-patch admin admin`  
+`  orientdb> import database <exportしたDBファイル> -preserveClusterIDs=true`  
+★exportしたDBファイルは汎用的なものを媒体として置いておくほうがよい？  
+`  orientdb> info`  
+`　orientdb> disconnect`  
+`  orientdb> exit`  
+`sudo /etc/init.d/orientdb.sh stop`  
+`sudo /etc/init.d/orientdb.sh status`  
+
+####Modify OrientDB user
+`sudo usermod -a -G orientdb tomcat7`  
+`sudo chmod -R g+w /opt/orientdb/databases/of-patch`  
+
+##Install OF-Patch manager
+
+Download ofpm package from https://github.com/oolorg/ool-ofp-manager .  
+★ここでMavenによるビルドが必要になるが、
+　最初からビルド済みのWarファイルを置いておくことは可能？
+
+`sudo mkdir /var/lib/tomcat7/webapps/ofpm`  
 
 
+
+####Modify ofpm.properties
+`sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`
+
+Edit as follows:
+
+`  db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch`  
+`  db.user=admin`  
+`  db.password=admin`  
 
 
 
