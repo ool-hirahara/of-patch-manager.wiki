@@ -91,6 +91,11 @@ Edit as follows:
       db.user=admin  
       db.password=admin  
 
+####Make directory for ofpmlog
+
+    sudo mkdir /var/log/ofpm  
+    sudo chown tomcat7.tomcat7 /var/log/ofpm  
+
 
 ##Configuring Apache and Tomcat
 
