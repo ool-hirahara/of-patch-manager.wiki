@@ -1,3 +1,7 @@
+「★」で始まる行は記載方針を検討中です。
+
+* * *
+
 ##Prerequisites
 
 ####Install ryu
