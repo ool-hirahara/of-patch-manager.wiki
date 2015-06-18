@@ -4,52 +4,59 @@
 
 ##Prerequisites
 
-####Install ryu
+####Install ryu  
 
-★ryuのインストールページへのリンクを張ればよい？  
-　（OSSなので勝手にそういうことしても大丈夫？）   
-★もしくはインストール手順を記載する？コマンド的には10行くらい。
+    sudo apt-get install python-pip  
+    sudo apt-get install git  
+    sudo apt-get install libxml2-dev libxslt-dev python-dev zlib1g-dev  
+    sudo pip install lxml  
+    sudo pip install paramiko
+    sudo pip install -U six
+    sudo pip install ryu
 
-You will need the following installed in your environment that runs ofc  
+####Operation check  
+
+    ryu-manager --version  
+
+####Getting source  
+
+    git clone git://github.com/osrg/ryu.git  
+
+####Install package(for OFC)  
+
+You will need the following installed in your environment that runs ofc:  
 
     sudo pip install httplib2  
     sudo pip install unirest  
 
-##Install ofc
+##Install ofc  
 
-Download ofc package from https://github.com/oolorg/ool-ofc .  
+    # ここはgithubから持ってきたソースを展開する手順に変更する  
+    sudo cp -rp ofp_ofc_ryu/ /usr/local/lib/  
 
-    sudo unzip ool-ofc-master.zip /usr/local/lib/ofp-ofc_ryu  
+####Modify config file  
 
-####Modify config file
+`sudo vi /usr/local/lib/ofp_ofc_ryu/conf/ofp-ofc.conf`  
 
-`sudo vi /usr/local/lib/ofp-ofc_ryu/conf/ofp-ofc.conf`  
-
-Edit as follows:
+Edit as follows:  
 
     log_dir = "/var/log/ofp-ofc-ryu"  
     log_file = "ofc.log"  
-    ofpm_set_flow_url = "http://<ofpmサーバIP>:18080/ofpm/logical_topology/setFlow"  
-    ofpm_init_flow_url = "http://<ofpmサーバIP>:18080/ofpm/logical_topology/initFlow"  
-
-★<ofpmサーバIP>はどう表現する？
+    ofpm_set_flow_url = "http://localhost:18080/ofpm/logical_topology/setFlow"  
+    ofpm_init_flow_url = "http://localhost:18080/ofpm/logical_topology/initFlow"  
 
 ####Modify init file
 
-`sudo cp /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu /etc/init.d`  
-
-★現状のgithubにはbinディレクトリがない（起動ファイルもない）ので  
-  githubに登録するなど作業が必要。
-
-    cd /etc/init.d  
-    chmod 755 ofp-ofc-ryu  
-    sudo vi /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu  
+    sudo cp /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu /etc/init.d`  
+    chmod 755 /etc/init.d/ofp-ofc-ryu  
+    sudo vi /etc/init.d/ofp-ofc-ryu  
 
 Edit as follows:  
 
     WSGI_PORT=28080  
-    WSGI_HOST="192.168.56.101"  
+    WSGI_HOST="localhost"  
     APPDIR=/usr/local/lib/ofp_ofc_ryu  
+
     sudo update-rc.d ofp-ofc-ryu defaults  
 
 
