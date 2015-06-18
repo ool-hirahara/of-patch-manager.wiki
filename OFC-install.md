@@ -56,15 +56,9 @@ Edit as follows:
     WSGI_PORT=28080  
     WSGI_HOST="localhost"  
     APPDIR=/usr/local/lib/ofp_ofc_ryu  
+  
+    sudo update-rc.d ofp-ofc-ryu defaults    
 
-    sudo update-rc.d ofp-ofc-ryu defaults  
+####Make directory for ofclog  
 
-
-
-
-
-
-
-
-
-
+    sudo mkdir /var/log/ofp-ofc-ryu  
