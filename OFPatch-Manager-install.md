@@ -16,7 +16,7 @@
 Download OrientDB from http://orientdb.com/ .
 
 _Note:_  
-You will need **previous version 1.7.9**.
+You will need **version 1.7.9**.
 
 ####Create user for OrientDB
 
@@ -38,6 +38,10 @@ Add the following line in "\<users\>" section.
 
     <user name="admin" password="admin" resources="*"/>  
 
+Note:  
+You can use another name ***"admin"*** and password ***"admin"***.
+If you changed it, you should use same parameter in "ofpm.properties".
+
 ####Modify init file
     sudo cp /opt/orientdb/bin/orientdb.sh /etc/init.d/  
     sudo sed -i "s|YOUR_ORIENTDB_INSTALLATION_PATH|/opt/orientdb|;s|USER_YOU_WANT_ORIENTDB_RUN_WITH|orientdb|"  /etc/init.d/orientdb.sh
@@ -51,19 +55,21 @@ Edit as follows:
     sudo -u $ORIENTDB_USER sh -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./shutdown.sh 1>>../log/orientdb.log 2>>../log/orientdb.err &"  
 
 ####Set up OrientDB
+
+    # OrientDBのexportデータの置き場が決まったら、git cloneでそれを取ってくる手順に変更する
+    gzip -d of-patch_0603.export.gz  
+
     sudo /etc/init.d/orientdb.sh start  
     sudo /etc/init.d/orientdb.sh status  
     sudo /opt/orientdb/bin/console.sh  
-    orientdb> create database remote:127.0.0.1/of-patch admin admin plocal  
-
-★IPを書く箇所はどう書く？  
-
+    orientdb> create database remote:localhost/of-patch admin admin plocal  
     orientdb> disconnect  
-    orientdb> connect remote:192.168.56.101/of-patch admin admin  
-    orientdb> import database <exportしたDBファイル> -preserveClusterIDs=true  
+    orientdb> connect remote:<your ip address>/of-patch admin admin  
 
-★exportしたDBファイルは汎用的なものを媒体として置いておくほうがよい？  
+Note:  
+**your ip address** can change your ip address.
 
+    orientdb> import database /tmp/of-patch_0603.export -preserveClusterIDs=true  
     orientdb> info  
     orientdb> disconnect  
     orientdb> exit  
@@ -76,26 +82,28 @@ Edit as follows:
 
 ##Install OF-Patch manager
 
-Download ofpm package from https://github.com/oolorg/ool-ofp-manager .  
-★ここでMavenによるビルドが必要になるが、
-　最初からビルド済みのWarファイルを置いておくことは可能？
-
+    # githubにwarファイルを置いておき、それを取ってくる手順に変更する
     sudo mkdir /var/lib/tomcat7/webapps/ofpm  
+    sudo mv of-patch-manager.war /var/lib/tomcat7/webapps/ofpm/  
+    sudo jar xvf of-patch-manager.war  
 
 ####Modify ofpm.properties
     sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties  
 
 Edit as follows:
 
-      db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch  
-      db.user=admin  
-      db.password=admin  
+    db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch  
+    db.driver=org.okinawaopenlabs.orientdb.drivers.OrientJdbcDriver  
+    db.user=admin  
+    db.password=admin  
+
+Note:  
+**db.user** and **db.password** are must to be same parameter in "/opt/orientdb/config/orientdb-server-config.xml".
 
 ####Make directory for ofpmlog
 
     sudo mkdir /var/log/ofpm  
     sudo chown tomcat7.tomcat7 /var/log/ofpm  
-
 
 ##Configuring Apache and Tomcat
 
@@ -132,5 +140,4 @@ Edit as follows:
 
 ★上記まででインストール自体は終わり。  
 　RESTでDB情報を登録するところは別のReadmeに記載する？
-
 
