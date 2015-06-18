@@ -114,7 +114,7 @@ Create "ofpm.conf" as follows:
       Listen 18080  
       <VirtualHost *:18080>  
         <Location / >  
-          ProxyPass ajp://<ofpm server IP>:18009/  
+          ProxyPass ajp://localhost:18009/  
           Header set Access-Control-Allow-Origin *  
           Header set Access-Control-Allow-Headers Content-Type  
           Header set Allow GET,POST,PUT,DELETE,OPTIONS  
@@ -128,16 +128,12 @@ Create "ofpm.conf" as follows:
     sudo a2enmod proxy_ajp  
     sudo a2ensite ofpm  
     sudo service apache2 restart  
-    sudo cd /var/lib/tomcat7/conf  
 
-`sudo vi server.xml`  
+    cd /var/lib/tomcat7/conf  
+    sudo vi server.xml  
 
 Edit as follows:
 
 `<Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />`  
 
 `sudo service tomcat7 restart`  
-
-★上記まででインストール自体は終わり。  
-　RESTでDB情報を登録するところは別のReadmeに記載する？
-
