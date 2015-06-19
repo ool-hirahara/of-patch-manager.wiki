@@ -14,5 +14,5 @@
 
 **API document**
 
-* [[decice_mng]]
+* [[Device_mng]]
 
