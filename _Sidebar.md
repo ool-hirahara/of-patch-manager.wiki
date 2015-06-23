@@ -12,7 +12,7 @@
 
 * [[OFPatch tutorial]]
 
-**API document**
+**API Reference**
 
 * [[Device_mng]]
 
