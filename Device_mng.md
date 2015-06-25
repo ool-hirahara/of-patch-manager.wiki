@@ -3,32 +3,32 @@
 
 - - -
 #####URI  
-htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng			
+    htttp://<ofpm ip address>:<port>/ofpm/device_mng  
 
 * * *
-#####メソッド
-|メソッド名|説明|
+#####Method
+|Method name|Description|
 |---|---|
 |POST|デバイスの生成|
 |GET|デバイスリスト読み出し |
 
 * * *
-######リクエストパラメータ（POST）  
+#####Request parameters（POST）  
 パラメータはJSON形式  
 
-|パラメータ名|値|必須|説明|
-|---|---|---|---|
-|deviceName|デバイス名を指定|○||
-|deviceTpye|デバイスタイプを指定|○||
-|datapathId|SWのdatapath_idを指定|||
-|ofcIp|対象機器を管理しているofcのIpアドレス情報|||
+|Parameter Name|Value|Description|
+|---|---|---|
+|deviceName|デバイス名を指定||
+|deviceTpye|デバイスタイプを指定||
+|datapathId|SWのdatapath_idを指定||
+|ofcIp|対象機器を管理しているofcのIpアドレス情報||
 
 * * *
-#####リクエストパラメータ（GET）			
-※パラメータはなし
+#####Request parameters（GET）			
+※None parameter
 
 * * *
-#####リクエストサンプル（POST）
+#####Request sample（POST）
 http://172.16.1.8:18080/ofpm/device_mng			
 
     {  
@@ -39,36 +39,36 @@ http://172.16.1.8:18080/ofpm/device_mng
     }
 
 * * *
-#####リクエストサンプル（GET）  
+#####Request sample（GET）  
 http://172.16.1.8:18080/ofpm/device_mng  
 
 * * *
-#####レスポンス（POST）
-|パラメータ名|値|必須|説明|
-|---|---|---|---|
+#####Response（POST）
+|Parameter name|Value|Description|
+|---|---|---|
 |status|HTTPステータスコード|○|応答される値については別シート参照|
 |message|HTTPメッセージ||エラーメッセージが格納される。|
 
 * * *
-#####レスポンス（GET）
-|パラメータ名|値|必須|説明|
-|---|---|---|---|
-|result|デバイス情報<br>取得できた場合は、以下のリスト情報を応答する。|	||
+#####Response（GET）
+|Parameter name|Value|Description|
+|---|---|---|
+|result|デバイス情報<br>取得できた場合は、以下のリスト情報を応答する。|	|
 |datapathId|SWのdatapath_idを指定||
 |ofcIp|対象機器を管理しているofcのIpアドレス情報||
 |deviceName|デバイス名||
 |deviceType|デバイスタイプ||
-|status|HTTPステータスコード|○|応答される値については別シート参照|
+|status|HTTPステータスコード|応答される値については別シート参照|
 |message|HTTPメッセージ||エラーメッセージが格納される。|
 
 * * *
-#####レスポンスサンプル（POST）
+#####Response sample（POST）
     {  
       status:200  
     }  
 
 * * *
-#####レスポンスサンプル（GET）  
+#####Response sample（GET）  
     {
       "result": [
           {
