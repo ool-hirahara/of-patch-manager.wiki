@@ -3,10 +3,11 @@
 ##Mininet  
 
     git clone git://github.com/mininet/mininet  
+    sudo mininet/util/install.sh -a
 
 ##Run mininet
 
-    sudo python mininet_3sw4host_topo.py  
+    sudo python /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/mininet_3sw4host_topo.py  
 
 ##Database settings  
 
