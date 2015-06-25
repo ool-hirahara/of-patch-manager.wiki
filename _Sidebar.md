@@ -15,4 +15,4 @@
 **API Reference**
 
 * [[Device_mng]]
-* [[(Template)]]
+* [[（Template）]]
