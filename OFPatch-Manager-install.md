@@ -1,5 +1,3 @@
-「★」で始まる行は記載方針を検討中です。
-
 * * *
 
 ##Prerequisites
@@ -56,8 +54,9 @@ Edit as follows:
 
 ####Set up OrientDB
 
-    # OrientDBのexportデータの置き場が決まったら、git cloneでそれを取ってくる手順に変更する
-    gzip -d of-patch_0603.export.gz  
+    ★ /tmpでgit cloneしてそれを使う手順（仮）  
+    cd /tmp
+    git clone git://github.com/of-patch-manager
 
     sudo /etc/init.d/orientdb.sh start  
     sudo /etc/init.d/orientdb.sh status  
@@ -69,7 +68,7 @@ Edit as follows:
 Note:  
 **your ip address** can change your ip address.
 
-    orientdb> import database /tmp/of-patch_0603.export -preserveClusterIDs=true  
+    orientdb> import database /tmp/of-patch-manager/tools/ofpm_empty_orientdb.export.gz -preserveClusterIDs=true  
     orientdb> info  
     orientdb> disconnect  
     orientdb> exit  
