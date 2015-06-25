@@ -4,7 +4,6 @@
 ####Install tomcat7
 
     sudo apt-get install tomcat7  
-    sudo apt-get install tomcat7-docs tomcat7-admin
 
 ####Install apache2
 
@@ -14,16 +13,16 @@
 Download OrientDB from http://orientdb.com/ .
 
 _Note:_  
-You will need **version 1.7.9**.
+You will need **version 2.X.X**.
 
 ####Create user for OrientDB
 
     sudo useradd -d /opt/orientdb -M -r -s /bin/false -U orientdb
 
 ####Install OrinetDB
-    sudo unzip orientdb-community-1.7.9.zip -d /opt  
+    sudo unzip orientdb-community-2.0.11.zip -d /opt  
     cd /opt  
-    sudo ln -s orientdb-community-1.7.9 orientdb  
+    sudo ln -s orientdb-community-2.0.11 orientdb  
     sudo chown -R orientdb.orientdb orientdb*  
     sudo chmod 775 /opt/orientdb/bin  
     sudo chmod 775 /opt/orientdb/log  
@@ -54,7 +53,6 @@ Edit as follows:
 
 ####Set up OrientDB
 
-    ★ /tmpでgit cloneしてそれを使う手順（仮）  
     cd /tmp
     git clone git://github.com/of-patch-manager
 
@@ -81,10 +79,13 @@ Note:
 
 ##Install OF-Patch manager
 
-    # githubにwarファイルを置いておき、それを取ってくる手順に変更する
+    cd /tmp/of-patch-manager  
+    mvn compile  
+    mvn package  
     sudo mkdir /var/lib/tomcat7/webapps/ofpm  
-    sudo mv of-patch-manager.war /var/lib/tomcat7/webapps/ofpm/  
-    sudo jar xvf of-patch-manager.war  
+    sudo mv target/of-patch-manager.war /var/lib/tomcat7/webapps/ofpm/  
+    cd /var/lib/tomcat7/webapps/ofpm/  
+    sudo jar xvf target/of-patch-manager.war  
 
 ####Modify ofpm.properties
     sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties  
@@ -97,7 +98,7 @@ Edit as follows:
     db.password=admin  
 
 Note:  
-**db.user** and **db.password** are must to be same parameter in "/opt/orientdb/config/orientdb-server-config.xml".
+***db.user*** and ***db.password*** are must to be same parameter in "/opt/orientdb/config/orientdb-server-config.xml".
 
 ####Make directory for ofpmlog
 
