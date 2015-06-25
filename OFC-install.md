@@ -1,5 +1,3 @@
-「★」で始まる行は記載方針を検討中です。
-
 * * *
 
 ##Prerequisites
@@ -31,8 +29,10 @@ You will need the following installed in your environment that runs ofc:
 
 ##Install ofc  
 
-    # ここはgithubから持ってきたソースを展開する手順に変更する  
-    sudo cp -rp ofp_ofc_ryu/ /usr/local/lib/  
+    ★ /tmpでgit cloneしてそれを使う手順（仮）  
+    cd /tmp
+    git clone git://github.com/of-patch-openflow-controller  
+    sudo cp -rp /tmp/of-patch-openflow-controller/ofp_ofc_ryu/ /usr/local/lib/  
 
 ####Modify config file  
 
