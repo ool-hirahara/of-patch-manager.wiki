@@ -4,8 +4,10 @@
 
 ##Install OF-Patch GUI  
 
-    # githubから持ってきたソースをなんとか
-    sudo cp -rp ofc/ /var/www/html  
+    ★ /tmpでgit cloneしてそれを使う手順（仮）  
+    cd /tmp  
+    git clone git://github.com/of-patch-gui  
+    sudo cp -rp  /tmp//of-patch-gui/ofc/ /var/www/html  
 
 ####Modify config file
 
