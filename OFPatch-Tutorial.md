@@ -1,6 +1,6 @@
 ##Network Configuration
 
-##Mininet  
+##Install mininet  
 
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
