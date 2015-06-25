@@ -6,6 +6,16 @@ Welcome to the OF-Patch wiki!
 ＜簡単に説明を入れる＞
 
 
+##推奨環境
+
+    OS:Ubuntu14.04(64bit)  
+    browser:Google Chorom  
+    python ver:2.7  
+    java ver:1.7  
+    Openflow:1.3
+
+##Install
+
 * [OFPatch-Manager-install](https://github.com/ool-hirahara/test/wiki/OFPatch-Manager-install)  
 * [OFC-install](https://github.com/ool-hirahara/test/wiki/OFC-install)  
 * [GUI-install](https://github.com/ool-hirahara/test/wiki/GUI-install)  
