@@ -13,7 +13,7 @@ Welcome to the OF-Patch wiki!
     python ver:2.7  
     java ver:1.7  
     Openflow:1.3
-    ryu:3.XX  
+    ryu:3.22  
 
 * その他の詳細は個別のインストールページ、pomファイルを参照のこと・  
 　とかく。
