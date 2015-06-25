@@ -15,6 +15,9 @@ Welcome to the OF-Patch wiki!
     Openflow:1.3
     ryu:3.XX  
 
+* その他の詳細は個別のインストールページ、pomファイルを参照のこと・  
+　とかく。
+
 ##Install
 
 * [OFPatch-Manager-install](https://github.com/ool-hirahara/test/wiki/OFPatch-Manager-install)  
