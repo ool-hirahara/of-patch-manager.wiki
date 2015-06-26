@@ -3,7 +3,7 @@
 ##Prerequisites
 ####Install tomcat7
 
-    sudo apt-get install tomcat7  
+`sudo apt-get install tomcat7`  
 
 ####Install apache2
 
@@ -17,7 +17,7 @@ You will need **version 2.X.X**.
 
 ####Create user for OrientDB
 
-    sudo useradd -d /opt/orientdb -M -r -s /bin/false -U orientdb
+`sudo useradd -d /opt/orientdb -M -r -s /bin/false -U orientdb`  
 
 ####Install OrinetDB
     sudo unzip orientdb-community-2.0.11.zip -d /opt  
@@ -88,9 +88,9 @@ Note:
     sudo jar xvf target/of-patch-manager.war  
 
 ####Modify ofpm.properties
-    sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties  
+`sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`  
 
-Edit as follows:
+Edit as follows:  
 
     db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch  
     db.driver=org.okinawaopenlabs.orientdb.drivers.OrientJdbcDriver  
@@ -122,8 +122,13 @@ Create "ofpm.conf" as follows:
         </Location>  
       </VirtualHost>  
 
+`sudo vi /etc/apache2/sites-available/000-default.conf`  
 
+Edit as follows:  
+    
+    DocumentRoot /var/www/html/ofc/ryu/ctrl  
 
+    sudo service apache2 reload  
 
 ####Modify apache2
 
@@ -137,6 +142,6 @@ Create "ofpm.conf" as follows:
 
 Edit as follows:
 
-`<Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />`  
+    <Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />  
 
 `sudo service tomcat7 restart`  
