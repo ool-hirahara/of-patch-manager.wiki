@@ -3,7 +3,7 @@
 
 - - -
 #####URI  
-    htttp://<ofpm ip address>:<port>/ofpm/device_mng  
+    http://<ofpm ip address>:<port>/ofpm/device_mng  
 
 * * *
 #####Method
