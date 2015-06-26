@@ -4,13 +4,13 @@
 
 **Installation**
 
-* [[OFPatch Manager install]]
+* [[OF Patch Manager install]]
 * [[OFC install]]
 * [[GUI install]]
 
 **Getting Started**
 
-* [[OFPatch tutorial]]
+* [[OF Patch tutorial]]
 
 **API Reference**
 
