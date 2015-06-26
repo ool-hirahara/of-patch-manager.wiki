@@ -14,7 +14,7 @@
 |POST|デバイスの生成|
 
 * * *
-#####Request parameters（POST）  
+#####Request parameters（GET）			
 
 |Parameter Name|Value|Description|
 |---|---|---|
@@ -23,42 +23,23 @@
 |band|帯域幅情報を指定<br>・10Gbps<br>・1GBps||
 
 * * *
-#####Request parameters（GET）			
-※None parameter
-
-* * *
 #####Request sample（POST）
-http://172.16.1.8:18080/ofpm/  
-
-    {  
-      
-    }
-
-* * *
-#####Request sample（GET）  
-http://172.16.1.8:18080/ofpm/  
+http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01			
+    {			
+       'portName':'Port1',			
+       'portNumber':1			
+       'band':'10Gbps'			
+    }			
 
 * * *
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-||||
-
-* * *
-#####Response（GET）
-|Parameter name|Value|Description|
-|---|---|---|
-|||
+|status|HTTPステータスコード|応答される値については別シート参照|
+|nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response sample（POST）
     {  
       status:200  
     }  
-
-* * *
-#####Response sample（GET）  
-    {
-      "status": 200
-    }  
-  
