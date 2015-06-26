@@ -1,53 +1,56 @@
 ###OpenFlow Patch Manager(OFPM) REST API  
+ポートの更新  
+ポートの削除  
 
 - - -
 #####URI  
+`htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng/port/{deviceName}/{portName}`
+
 
 * * *
 #####Method
 |Method name|Description|
 |---|---|
-|POST||
-|GET||
+|PUT|ポートの更新|
+|GET|ポートの削除|
 
 * * *
-#####Request parameters（POST）  
-
+#####Request parameters（PUT）  
 
 |Parameter Name|Value|Description|
 |---|---|---|
-||||
-||||
-||||
-||||
+|portName|ポート名を指定||
+|portNumber|ポート番号を指定||
+|band|帯域幅情報を指定<br>・10Gbps<br>・1Gbps|Spine-Leaf間は10Gbpsを指定<br>Leaf-他機器間は1Gbpsを指定|
 
 * * *
-#####Request parameters（GET）			
+#####Request parameters（DELETE）
 ※None parameter
 
 * * *
 #####Request sample（POST）
-http://172.16.1.8:18080/ofpm/  
-
-    {  
-      
-    }
+http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1  
+    {			
+        'portNumber':101  
+    }	
 
 * * *
-#####Request sample（GET）  
-http://172.16.1.8:18080/ofpm/  
+#####Request sample（DELETE）  
+http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1
 
 * * *
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-||||
+|status|HTTPステータスコード|応答される値については別シート参照|
+|nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
-#####Response（GET）
+#####Response（DELETE）
 |Parameter name|Value|Description|
 |---|---|---|
-|||
+|status|HTTPステータスコード|応答される値については別シート参照|
+|nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response sample（POST）
@@ -56,7 +59,7 @@ http://172.16.1.8:18080/ofpm/
     }  
 
 * * *
-#####Response sample（GET）  
+#####Response sample（DELETE）  
     {
       "status": 200
     }  
