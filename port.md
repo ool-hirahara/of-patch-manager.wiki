@@ -1,25 +1,26 @@
 ###OpenFlow Patch Manager(OFPM) REST API  
 
+ポートの生成
+
 - - -
 #####URI  
+
+`http://<OFMサーバIP>:<ポート>/ofpm/device_mng/port/{deviceName}`
 
 * * *
 #####Method
 |Method name|Description|
 |---|---|
-|POST||
-|GET||
+|POST|デバイスの生成|
 
 * * *
 #####Request parameters（POST）  
 
-
 |Parameter Name|Value|Description|
 |---|---|---|
-||||
-||||
-||||
-||||
+|portName|ポート名を指定||
+|portNumber|ポート番号を指定||
+|band|帯域幅情報を指定<br>・10Gbps<br>・1GBps||
 
 * * *
 #####Request parameters（GET）			
