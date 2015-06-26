@@ -1,12 +1,11 @@
 Welcome to the OF-Patch wiki!
 
-
 ##What's OF-Patch?
 
 ＜簡単に説明を入れる＞
 
 
-##推奨環境
+##Recommended system requirements
 
     OS:Ubuntu14.04(64bit)  
     browser:Google Chorom  
@@ -15,10 +14,9 @@ Welcome to the OF-Patch wiki!
     Openflow:1.3
     ryu:3.22  
 
-* その他の詳細は個別のインストールページ、pomファイルを参照のこと・  
-　とかく。
+For details, please refer to the following installation pages, and *pom.xml*.  
 
-##Install
+##Install guide  
 
 * [OFPatch-Manager-install](https://github.com/ool-hirahara/test/wiki/OFPatch-Manager-install)  
 * [OFC-install](https://github.com/ool-hirahara/test/wiki/OFC-install)  
