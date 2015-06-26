@@ -122,7 +122,8 @@ Create "ofpm.conf" as follows:
         </Location>  
       </VirtualHost>  
 
-★このあたりにGUIアクセスの際、IPのみ指定すればよいよう設定ファイルの作成が必要
+
+
 
 ####Modify apache2
 
