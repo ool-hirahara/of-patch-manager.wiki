@@ -2,62 +2,81 @@
 
 - - -
 #####URI  
+`htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng/connectedPort`
+
 
 * * *
 #####Method
 |Method name|Description|
 |---|---|
-|POST||
-|GET||
+|GET|接続済みのポートを取得する|
 
 * * *
-#####Request parameters（POST）  
-
+#####Request parameters（GET）  
 
 |Parameter Name|Value|Description|
 |---|---|---|
-||||
-||||
-||||
-||||
+|deviceName|デバイス名を指定||
 
 * * *
-#####Request parameters（GET）			
-※None parameter
-
-* * *
-#####Request sample（POST）
-http://172.16.1.8:18080/ofpm/  
-
-    {  
-      
-    }
-
-* * *
-#####Request sample（GET）  
-http://172.16.1.8:18080/ofpm/  
-
-* * *
-#####Response（POST）
-|Parameter name|Value|Description|
-|---|---|---|
-||||
+#####Request sample（GET）
+http://127.0.0.1:18080/ofpm/device_mng/connectedPort?deviceName=NETGEAR_GS116_HUB01			
 
 * * *
 #####Response（GET）
 |Parameter name|Value|Description|
 |---|---|---|
-|||
-
-* * *
-#####Response sample（POST）
-    {  
-      status:200  
-    }  
+|result|接続されているポート分のlinkを保持|
+| link|-|
+|  portName|ポート名|
+|  portNumber|ポート番号|
+|  ofpFlag|未使用|
+|  deviceName|デバイス名|
+|  deviceType|デバイスタイプ|
+|status|HTTPステータスコード|応答される値については別シート参照|
+|message|HTTPメッセージ|エラーメッセージが確認される|
 
 * * *
 #####Response sample（GET）  
     {
-      "status": 200
-    }  
+        "result": [
+            {
+                "link": [
+                    {
+                        "portName": "Port1",
+                        "portNumber": 1,
+                        "ofpFlag": "false",
+                        "deviceName": "NETGEAR_GS116_HUB01",
+                        "deviceType": "Switch"
+                    },
+                    {
+                        "portName": "eth-0-13",
+                        "portNumber": 13,
+                        "ofpFlag": "true",
+                        "deviceName": "CENTEC_V350_LEAF5",
+                        "deviceType": "Leaf"
+                    }
+                ]
+            },
+            {
+                "link": [
+                    {
+                        "portName": "Port2",
+                        "portNumber": 2,
+                        "ofpFlag": "false",
+                        "deviceName": "NETGEAR_GS116_HUB01",
+                        "deviceType": "Switch"
+                    },
+                    {
+                        "portName": "eth-0-14",
+                        "portNumber": 14,
+                        "ofpFlag": "true",
+                        "deviceName": "CENTEC_V350_LEAF5",
+                        "deviceType": "Leaf"
+                    }
+                ]
+            }
+        ],
+        "status": 200
+    }
   
