@@ -11,6 +11,8 @@ We make the same configuration as this figure.
 
 ##Install mininet  
 
+We need mininet to make same device configure.  
+
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
 
@@ -23,8 +25,8 @@ We make the same configuration as this figure.
 ★図の中のホスト、スイッチのようなデバイスを登録するよ。
 　と書く。
 
-We will register the devices of the previous figure.
-
+We will register the devices information as a previous figure.
+[[Device_mng]]
 
 ####Register Device  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'spine1','deviceType':'Spine','datapathId':'0000001432086945','ofcIp':'<your_ip_address>:28080'}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
@@ -37,6 +39,8 @@ We will register the devices of the previous figure.
 
 ★各デバイスが持ってるポート情報を登録する。
 　と書く。
+[[Port]]
+
 
 ####Register Port  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth1','portNumber':1,'band':'10Gbps'}" "http://<your_ip_address>:18080/ofpm/device_mng/port/spine1"  
@@ -57,6 +61,9 @@ We will register the devices of the previous figure.
 
 ★先ほど登録したポートとポートをつなぐための経路を入れる。
 　と書く。
+
+
+[[Connect]]
 
 ####Register Connection Information  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf1','portName':'leaf1-eth1'},{'deviceName':'spine1','portName':'spine1-eth1'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
