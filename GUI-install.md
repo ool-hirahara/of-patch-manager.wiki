@@ -2,6 +2,9 @@
 
 ##Install OF-Patch GUI  
 
+★GUIはインストールがmustではないということを注意書きする。(Note)  
+
+
     cd /tmp  
     git clone git://github.com/of-patch-gui  
     sudo cp -rp  /tmp//of-patch-gui/ofc/ /var/www/html  
