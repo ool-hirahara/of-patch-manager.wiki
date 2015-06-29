@@ -8,13 +8,13 @@ Welcome to the OF-Patch wiki!
 ##System requirements
 
     OS:Ubuntu14.04(64bit)  
-    browser:Google Chorom  
+    browser:Google Chrome  
     python ver:2.7  
     java ver:1.7  
     Openflow:1.3
     ryu:3.22  
 
-For details, please refer to the following installation pages, and *pom.xml*.  
+For details, please refer to the following installation pages.  
 
 ##Install guide  
 
