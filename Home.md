@@ -24,5 +24,5 @@ For details, please refer to the following installation pages, and *pom.xml*.
 
 
 
-
+★サイドバーとおなじ構成をつくる
 
