@@ -145,3 +145,5 @@ Edit as follows:
     <Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />  
 
 `sudo service tomcat7 restart`  
+
+★バージョン情報をRESTで取得する（正常性確認）
