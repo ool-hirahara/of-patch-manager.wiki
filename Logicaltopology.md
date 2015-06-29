@@ -26,9 +26,9 @@
 |nodes|-||
 |　ports|-||
 |　　ofpPortLink|-||
-|    　deviceName|デバイス名||
-|    　portName|ポート名||
-|   　 portNumber|ポート番号||
+|　　　deviceName|デバイス名||
+|　　　portName|ポート名||
+|　　　portNumber|ポート番号||
 |　deviceName|デバイス名||
 |　deviceType|ポート名★デバイスタイプの間違い？||
 |links|-||
