@@ -1,6 +1,11 @@
 
 ![OF-Pache_tutorial_NW構成](https://lh3.googleusercontent.com/Jmg77ZbeLDEy9OWwA2A2TtVbL6vWTDLZPJYPea3kS5zpykgQ5ZcGCPkdPbEC8zZZ9TMoxYw0vB0pYA8=w1578-h840-rw)
 
+★この図の通りの構成を作ります。
+　という説明を書く。
+
+This figure shows OF-Patch configuration example.
+We make the same configuration as this figure.
 
 ##Network Configuration
 
@@ -15,6 +20,12 @@
 
 ##Database settings  
 
+★図の中のホスト、スイッチのようなデバイスを登録するよ。
+　と書く。
+
+We will register the devices of the previous figure.
+
+
 ####Register Device  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'spine1','deviceType':'Spine','datapathId':'0000001432086945','ofcIp':'<your_ip_address>:28080'}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'leaf1','deviceType':'Leaf','datapathId':'0000d6611643814c','ofcIp':'<your_ip_address>:28080'}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
@@ -23,6 +34,9 @@
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'host2','deviceType':'Server','datapathId':'','ofcIp':''}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'host3','deviceType':'Server','datapathId':'','ofcIp':''}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'host4','deviceType':'Server','datapathId':'','ofcIp':''}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
+
+★各デバイスが持ってるポート情報を登録する。
+　と書く。
 
 ####Register Port  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth1','portNumber':1,'band':'10Gbps'}" "http://<your_ip_address>:18080/ofpm/device_mng/port/spine1"  
@@ -39,6 +53,10 @@
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'host2-eth0','portNumber':1,'band':'1Gbps'}" "http://<your_ip_address>:18080/ofpm/device_mng/port/host2"  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'host3-eth0','portNumber':1,'band':'1Gbps'}" "http://<your_ip_address>:18080/ofpm/device_mng/port/host3"  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'host4-eth0','portNumber':1,'band':'1Gbps'}" "http://<your_ip_address>:18080/ofpm/device_mng/port/host4"  
+
+
+★先ほど登録したポートとポートをつなぐための経路を入れる。
+　と書く。
 
 ####Register Connection Information  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf1','portName':'leaf1-eth1'},{'deviceName':'spine1','portName':'spine1-eth1'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
