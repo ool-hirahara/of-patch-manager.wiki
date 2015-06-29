@@ -5,7 +5,7 @@
 **Installation**
 
 * [[OF Patch Manager install]]
-* [[OF Patch Openflow Contoroller install]]
+* [[OF Patch OpenFlow Controller install]]
 * [[OF Patch GUI install]]
 
 **Getting Started**
