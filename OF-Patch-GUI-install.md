@@ -17,3 +17,5 @@ Edit as follows:
 
     var OFPM_URL = "http://localhost:18080/ofpm";  
 
+
+★バージョン情報をログで確認する（正常性確認）
