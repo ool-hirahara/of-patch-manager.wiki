@@ -40,7 +40,7 @@ We will register the devices information as a previous figure.
 ★各デバイスが持ってるポート情報を登録する。
 　と書く。
 
-We will register the port of each devices.
+We will register the port of each devices.  
 [[Port]]  
 
 
@@ -64,7 +64,7 @@ We will register the port of each devices.
 ★先ほど登録したポートとポートをつなぐための経路を入れる。
 　と書く。
 
-
+Connecting to port
 [[Connect]]  
 
 ####Register Connection Information  
