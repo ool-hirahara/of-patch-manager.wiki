@@ -61,3 +61,7 @@ Edit as follows:
 ####Make directory for ofclog  
 
     sudo mkdir /var/log/ofp-ofc-ryu  
+
+
+★バージョン情報をRESTで取得する（正常性確認）  
+　起動手順も……
