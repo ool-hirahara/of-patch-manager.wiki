@@ -24,4 +24,4 @@
 * [[Initflow]]
 * [[Connect]]
 * [[Disconnect]]
-* [[（Template）]]
+* [[(Status & Message)]]
