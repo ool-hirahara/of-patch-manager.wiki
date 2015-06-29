@@ -26,7 +26,7 @@ We need mininet to make same device configure.
 　と書く。
 
 We will register the devices information as a previous figure.
-[[Device_mng]]
+[[Device_mng]]  
 
 ####Register Device  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'spine1','deviceType':'Spine','datapathId':'0000001432086945','ofcIp':'<your_ip_address>:28080'}" "http://<your_ip_address>:18080/ofpm/device_mng/"  
@@ -39,7 +39,7 @@ We will register the devices information as a previous figure.
 
 ★各デバイスが持ってるポート情報を登録する。
 　と書く。
-[[Port]]
+[[Port]]  
 
 
 ####Register Port  
@@ -63,7 +63,7 @@ We will register the devices information as a previous figure.
 　と書く。
 
 
-[[Connect]]
+[[Connect]]  
 
 ####Register Connection Information  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf1','portName':'leaf1-eth1'},{'deviceName':'spine1','portName':'spine1-eth1'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
