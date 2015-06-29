@@ -5,7 +5,7 @@ Welcome to the OF-Patch wiki!
 ＜簡単に説明を入れる＞
 
 
-##Recommended system requirements
+##System requirements
 
     OS:Ubuntu14.04(64bit)  
     browser:Google Chorom  
