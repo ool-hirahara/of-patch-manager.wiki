@@ -1,53 +1,56 @@
 ###OpenFlow Patch Manager(OFPM) REST API  
+物理接続  
 
 - - -
 #####URI  
+`htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng/connect`
 
 * * *
 #####Method
 |Method name|Description|
 |---|---|
-|POST||
-|GET||
+|POST|物理リンク接続|
 
 * * *
 #####Request parameters（POST）  
 
-
 |Parameter Name|Value|Description|
 |---|---|---|
-||||
-||||
-||||
-||||
-
-* * *
-#####Request parameters（GET）			
-※None parameter
+|links|-||
+|　band|帯域幅を指定||
+|　link|-||
+|　　deviceName|デバイス名||
+|　　portName|ポート名||
+|　　portNumber|ポート番号||
 
 * * *
 #####Request sample（POST）
-http://172.16.1.8:18080/ofpm/  
+`http://127.0.0.1:18080/ofpm/device_mng/connect`  
 
     {  
-      
-    }
-
-* * *
-#####Request sample（GET）  
-http://172.16.1.8:18080/ofpm/  
+        links:[  
+          {  
+          band:"1024",  
+          link:[  
+              {  
+                  deviceName:"ooltss",  
+                  portName:"eht0"  
+              },  
+              {  
+                  deviceName:"C-Plane_SW01",  
+                  portName:"eth-0-23"  
+              }  
+           ]  
+         }  
+      ]  
+    }  
 
 * * *
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-||||
-
-* * *
-#####Response（GET）
-|Parameter name|Value|Description|
-|---|---|---|
-|||
+|status|HTTPステータスコード|応答される値については別シート参照|
+|nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response sample（POST）
@@ -55,9 +58,3 @@ http://172.16.1.8:18080/ofpm/
       status:200  
     }  
 
-* * *
-#####Response sample（GET）  
-    {
-      "status": 200
-    }  
-  
