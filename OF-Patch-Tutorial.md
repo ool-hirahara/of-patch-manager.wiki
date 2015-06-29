@@ -1,5 +1,5 @@
 
-![OF-Pache_tutorial_NW構成](https://drive.google.com/open?id=0B7_zZFRGsaYRMHM5el9mNlpIUms&authuser=0)
+![OF-Pache_tutorial_NW構成](https://lh3.googleusercontent.com/Jmg77ZbeLDEy9OWwA2A2TtVbL6vWTDLZPJYPea3kS5zpykgQ5ZcGCPkdPbEC8zZZ9TMoxYw0vB0pYA8=w1578-h840-rw)
 
 
 ##Network Configuration
