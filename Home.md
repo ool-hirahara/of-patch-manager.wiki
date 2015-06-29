@@ -18,11 +18,25 @@ For details, please refer to the following installation pages.
 
 ##Install guide  
 
-* [OFPatch-Manager-install](https://github.com/ool-hirahara/test/wiki/OFPatch-Manager-install)  
-* [OFC-install](https://github.com/ool-hirahara/test/wiki/OFC-install)  
-* [GUI-install](https://github.com/ool-hirahara/test/wiki/GUI-install)  
+* [[OF Patch Manager install]]  
+* [[OF Patch OpenFlow Controller install]]  
+* [[OF Patch GUI install]]  
+
+##Getting Started
+
+* [[OF Patch tutorial]]
 
 
+##API Reference
 
-★サイドバーとおなじ構成をつくる
-
+* [[Device_mng]]
+* [[Devicename]]
+* [[Port]]
+* [[Portname]]
+* [[Connectedport]]
+* [[Logicaltopology]]
+* [[Setflow]]
+* [[Initflow]]
+* [[Connect]]
+* [[Disconnect]]
+* [[(Status & Message)]]
