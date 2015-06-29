@@ -39,6 +39,8 @@ We will register the devices information as a previous figure.
 
 ★各デバイスが持ってるポート情報を登録する。
 　と書く。
+
+We will register the port of each devices.
 [[Port]]  
 
 
