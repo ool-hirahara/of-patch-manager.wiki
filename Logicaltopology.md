@@ -23,7 +23,7 @@
 
 |Parameter Name|Value|Description|
 |---|---|---|
-|nodes|||
+|nodes|-||
 | ports|||
 |  ofpPortLink|||
 |    deviceName|||
