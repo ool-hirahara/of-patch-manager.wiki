@@ -4,6 +4,9 @@
 ★この図の通りの構成を作ります。
 　という説明を書く。
 
+この図はOF-Patchを用いた構成例を示しています。
+
+
 This figure shows OF-Patch configuration example.
 We make the same configuration as this figure.
 
@@ -74,3 +77,33 @@ Connecting to port
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host2','portName':'host2-eth0'},{'deviceName':'leaf1','portName':'leaf1-eth3'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host3','portName':'host3-eth0'},{'deviceName':'leaf2','portName':'leaf2-eth2'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host4','portName':'host4-eth0'},{'deviceName':'leaf2','portName':'leaf2-eth3'}]}]}" "http://<your_ip_address>:18080/ofpm/physical_topology/connect"  
+
+★これで下準備は完了です。とかく
+
+
+##Verification
+
+★GUIを載せる  
+　さっき登録した機器情報に基づいて描画されてますよ。  
+
+
+★mininetのほうの構成も紹介する  
+　mininetも起動しておく。  
+　今はこことここがトポロジ的にはつながってるけど  
+　pingをうつと通らない。  
+　かつ、dump-flowしても何も入ってない。と説明。  
+
+★GUIから線をつないだ画像を見せる。  
+　（つなぎ方のチュートリアルもいる？）  
+　ここでpingを打つととおるよね。と書く。  
+　フローを見ても入ってるよね。と書く。  
+  
+★GUIから再度線を切り、  
+　フローがなくなったところを見せる。  
+　pingが不通となったところも紹介する。  
+
+
+
+
+
+
