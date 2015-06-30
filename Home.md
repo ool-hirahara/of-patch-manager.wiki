@@ -2,8 +2,8 @@ Welcome to the OF-Patch wiki!
 
 ##What's OF-Patch?
 
-＜簡単に説明を入れる＞
-
+OF-Patch is a SDN application to realize conventional patch panel by use of OpenFlow switch.  
+We can build a single large switch by combining plural OpenFlow switch.  
 
 ##System requirements
 
