@@ -25,7 +25,7 @@ We need mininet to make same device configure.
 
 ##Database settings  
 
-★図の中のホスト、スイッチのようなデバイスを登録するよ。
+★図の中のホスト、スイッチのようなデバイスを登録する。
 　と書く。
 
 We will register the devices information as a previous figure.
@@ -84,7 +84,8 @@ Connecting to port
 ##Verification
 
 ★GUIを載せる  
-　さっき登録した機器情報に基づいて描画されてますよ。  
+　さっき登録した機器情報に基づいて描画されている。  
+　と説明する。    
 
 
 ★mininetのほうの構成も紹介する  
