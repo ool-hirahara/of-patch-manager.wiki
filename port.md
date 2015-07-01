@@ -1,5 +1,3 @@
-###OpenFlow Patch Manager(OFPM) REST API  
-
 ポートの生成
 
 - - -
@@ -24,7 +22,8 @@
 
 * * *
 #####Request sample（POST）
-http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01			
+`http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01`  
+
     {			
        'portName':'Port1',			
        'portNumber':1			
