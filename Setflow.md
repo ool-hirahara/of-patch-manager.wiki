@@ -1,4 +1,3 @@
-###OpenFlow Patch Manager(OFPM) REST API  
 フロー設定
 
 - - -
@@ -24,6 +23,7 @@
 * * *
 #####Request sample（POST）
 `http://127.0.0.1:18080/ofpm/device_mng/setFlow`
+
     {			
        'dpid': '5e3e089e0161649a'			
        'inPort': 37, 			
