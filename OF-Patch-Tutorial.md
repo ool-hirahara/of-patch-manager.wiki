@@ -1,5 +1,5 @@
 
-![OF-Pache_tutorial_NW構成](https://lh3.googleusercontent.com/Jmg77ZbeLDEy9OWwA2A2TtVbL6vWTDLZPJYPea3kS5zpykgQ5ZcGCPkdPbEC8zZZ9TMoxYw0vB0pYA8=w1578-h840-rw)
+![OF-Pache_tutorial_NW構成](https://lh5.googleusercontent.com/SEZA95I51_ALu1ZrUOyx50VCw4V1YzS3ygrGW3aiZ_j3aVJI89fAoImZ4Gy-iEaezn_DtUQJT-ym_ZY=w1315-h836-rw)
 
 ★この図の通りの構成を作ります。
 　という説明を書く。
