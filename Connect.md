@@ -1,4 +1,3 @@
-###OpenFlow Patch Manager(OFPM) REST API  
 物理接続  
 
 - - -
