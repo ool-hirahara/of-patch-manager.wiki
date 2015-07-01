@@ -1,9 +1,8 @@
 * * *
 
+Note:The installation of the OF-Patch GUI is not required.
+
 ##Install OF-Patch GUI  
-
-★GUIはインストールがmustではないということを注意書きする。(Note)  
-
 
     cd /tmp  
     git clone git://github.com/of-patch-gui  
