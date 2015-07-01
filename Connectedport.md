@@ -1,4 +1,4 @@
-###OpenFlow Patch Manager(OFPM) REST API  
+接続済みのポートを取得する
 
 - - -
 #####URI  
@@ -20,7 +20,7 @@
 
 * * *
 #####Request sample（GET）
-http://127.0.0.1:18080/ofpm/device_mng/connectedPort?deviceName=NETGEAR_GS116_HUB01			
+`http://127.0.0.1:18080/ofpm/device_mng/connectedPort?deviceName=NETGEAR_GS116_HUB01`  
 
 * * *
 #####Response（GET）
