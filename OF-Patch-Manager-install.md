@@ -146,4 +146,5 @@ Edit as follows:
 
 `sudo service tomcat7 restart`  
 
-★バージョン情報をRESTで取得する（正常性確認）
+
+
