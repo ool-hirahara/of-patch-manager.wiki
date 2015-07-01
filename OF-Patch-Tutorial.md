@@ -83,10 +83,11 @@ Connecting to port
 
 ##Verification
 
+![GUI_初期状態](https://lh5.googleusercontent.com/flKO3UnHYa5ToyhYjlIfshD3wuUfPxi3usmRGjsdNSUDpbuBQt_tO22cBUixDjPduOKyEFY_280U1h0=w1315-h836-rw)
+
 ★GUIを載せる  
 　さっき登録した機器情報に基づいて描画されている。  
 　と説明する。    
-
 
 ★mininetのほうの構成も紹介する  
 　mininetも起動しておく。  
@@ -94,17 +95,21 @@ Connecting to port
 　pingをうつと通らない。  
 　かつ、dump-flowしても何も入ってない。と説明。  
 
+![GUI_接続前](https://lh3.googleusercontent.com/bLXeCkucSQ4KvyyeG1moDbK_0Sf2OqhndDyADR5bdeSzskARFrOvonSuE37dUp3yq42hd5CcFAmnzHA=w1315-h836-rw)
+
 ★GUIから線をつないだ画像を見せる。  
-　（つなぎ方のチュートリアルもいる？）  
-　ここでpingを打つととおるよね。と書く。  
+　ホストのポート同士をクリックしてつなぐ。  
+　ウインドウが出るのでOKとする。  
+　画面左上のcommitを押す。  
+　その後successがでれば成功。  
+
+![GUI_接続後](https://lh4.googleusercontent.com/kUi2uKHiZ-mQYdk09ZVHqC2iG346kak6yN35WZEiyVq8vOB572xLLbLZvVBFDovRuF-siKULt8gSRcQ=w1315-h836-rw)
+
+★ここでpingを打つととおるよね。と書く。  
 　フローを見ても入ってるよね。と書く。  
   
 ★GUIから再度線を切り、  
 　フローがなくなったところを見せる。  
 　pingが不通となったところも紹介する。  
 
-
-
-
-
-
+![GUI_切断前](https://lh4.googleusercontent.com/O5BDF-BCE7DPfaNjOUDkzVNT7n7TIZQw_tqjz0GiJPzWoIHnukva3Wr4U4t8Uuwu88ILh1lrO8P46Pg=w1315-h836-rw)
