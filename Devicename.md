@@ -1,5 +1,3 @@
-###OpenFlow Patch Manager(OFPM) REST API  
-
 デバイス情報取得  
 デバイスリスト更新  
 デバイスリスト削除  
@@ -37,7 +35,7 @@
 
 * * *
 #####Request sample（GET）
-http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01  
+`http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
 
     {  
       'deviceName':'NETGEAR_GS116_HUB02',  
@@ -48,10 +46,10 @@ http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01
 
 * * *
 #####Request sample（PUT）  
-http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01  
+`http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
 
 #####Request sample（DELETE）  
-http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01  
+`http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
 
 * * *
 #####Response（POST）
