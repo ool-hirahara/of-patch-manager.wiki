@@ -58,7 +58,7 @@
 |ofcIp|対象機器を管理しているofcのIpアドレス情報||
 |deviceName|デバイス名||
 |deviceType|デバイスタイプ||
-|status|HTTPステータスコード|応答される値については別シート参照|
+|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
 |message|HTTPメッセージ||エラーメッセージが格納される。|
 
 * * *
