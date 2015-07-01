@@ -1,4 +1,5 @@
-###OpenFlow Patch Manager(OFPM) REST API  
+論理トポロジ情報を取得  
+論理トポロジ情報を更新  
 
 - - -
 #####URI  
@@ -39,11 +40,11 @@
 
 * * *
 #####Request sample（GET）
-http://127.0.0.1:18080/ofpm/logical_topology?deviceNames=CENTEC_V350 SW_03&tokenId=aaa	
-  
+`http://127.0.0.1:18080/ofpm/logical_topology?deviceNames=CENTEC_V350 SW_03&tokenId=aaa`    
 * * *
+
 #####Request sample（PUT） 
-http://127.0.0.1:18080/ofpm/logical_topology 
+`http://127.0.0.1:18080/ofpm/logical_topology`  
  
     {  
        tokenId:"aaa",  
