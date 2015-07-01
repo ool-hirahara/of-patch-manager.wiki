@@ -34,7 +34,7 @@
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|応答される値については別シート参照|
+|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
 |nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
