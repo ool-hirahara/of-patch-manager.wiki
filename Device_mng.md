@@ -1,9 +1,9 @@
-###OpenFlow Patch Manager(OFPM) REST API  
-デバイスの生成／デバイスリスト読み出し  
+デバイスの生成
+デバイスリスト読み出し  
 
 - - -
 #####URI  
-    http://<ofpm ip address>:<port>/ofpm/device_mng  
+`http://<ofpm ip address>:<port>/ofpm/device_mng`  
 
 * * *
 #####Method
@@ -29,7 +29,7 @@
 
 * * *
 #####Request sample（POST）
-http://172.16.1.8:18080/ofpm/device_mng			
+`http://172.16.1.8:18080/ofpm/device_mng`  
 
     {  
       'deviceName':'NETGEAR_GS116_HUB01',  
@@ -40,7 +40,7 @@ http://172.16.1.8:18080/ofpm/device_mng
 
 * * *
 #####Request sample（GET）  
-http://172.16.1.8:18080/ofpm/device_mng  
+`http://172.16.1.8:18080/ofpm/device_mng`  
 
 * * *
 #####Response（POST）
