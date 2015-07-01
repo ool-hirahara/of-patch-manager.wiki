@@ -1,9 +1,8 @@
-###OpenFlow Patch Manager(OFPM) REST API  
 物理リンク切断
 
 - - -
 #####URI  
-`http://<OFMサーバIP>:<ポート>/ofpm/device_mng/disconnect  
+`http://<OFMサーバIP>:<ポート>/ofpm/device_mng/disconnect`  
 
 * * *
 #####Method
