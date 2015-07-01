@@ -1,4 +1,3 @@
-###OpenFlow Patch Manager(OFPM) REST API  
 ポートの更新  
 ポートの削除  
 
@@ -25,18 +24,17 @@
 
 * * *
 #####Request parameters（DELETE）
-※None parameter
-
 * * *
 #####Request sample（POST）
-http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1  
+`http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1`  
+
     {			
         'portNumber':101  
     }	
 
 * * *
 #####Request sample（DELETE）  
-http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1
+`http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1`  
 
 * * *
 #####Response（POST）
