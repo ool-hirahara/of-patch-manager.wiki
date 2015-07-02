@@ -147,4 +147,10 @@ Edit as follows:
 `sudo service tomcat7 restart`  
 
 
+####Operation check
 
+`tail -f /var/log/ofpm/of-patch-manager.log`
+
+Check  the following message is output:  
+
+    <ログ内容を記載>  
