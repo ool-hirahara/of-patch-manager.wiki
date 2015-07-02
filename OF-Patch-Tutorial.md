@@ -1,5 +1,5 @@
 
-![OF-Pache_tutorial_NW構成](https://lh5.googleusercontent.com/SEZA95I51_ALu1ZrUOyx50VCw4V1YzS3ygrGW3aiZ_j3aVJI89fAoImZ4Gy-iEaezn_DtUQJT-ym_ZY=w1315-h836-rw)
+![OF-Pache_tutorial_NW構成](https://lh4.googleusercontent.com/6lzgEVmjzkT--AXQPocrGR1j470_CTqk6BDfNdn6I-39zc2QBdbnTF1zKJ3jArlp1BJuziEMKflKZcw=w1240-h551-rw)
 
 図はOF-Patchを用いた構成例を示しています。
 チュートリアルでは、図のような構成を作成します。
@@ -219,6 +219,5 @@ GUI上で接続したいポート同士をクリックします。
     From 10.0.80.1 icmp_seq=9 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=10 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=11 Destination Host Unreachable
-
 
 
