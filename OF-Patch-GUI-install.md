@@ -18,7 +18,7 @@ Edit as follows:
 
 ####Operation check
 
-`tail -f /var/log/`
+`tail -f /var/log/`  
 ★ログファイルの場所がわからないので確認する  
 　ブラウザのコンソールから確認？  
 
