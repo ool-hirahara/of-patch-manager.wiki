@@ -46,7 +46,7 @@ Edit as follows:
 
 ####Modify init file
 
-    sudo cp /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu /etc/init.d`  
+    sudo cp /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu /etc/init.d  
     chmod 755 /etc/init.d/ofp-ofc-ryu  
     sudo vi /etc/init.d/ofp-ofc-ryu  
 
