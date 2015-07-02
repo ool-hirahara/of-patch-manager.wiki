@@ -5,7 +5,7 @@
 チュートリアルでは、図のような構成を作成します。
 
 This figure shows OF-Patch configuration example.
-We make the same configuration as this figure.
+In this tutorial, we make the same configuration as this figure.
 
 ##Network Configuration
 
