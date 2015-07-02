@@ -63,5 +63,11 @@ Edit as follows:
     sudo mkdir /var/log/ofp-ofc-ryu  
 
 
-★バージョン情報をRESTで取得する（正常性確認）  
-　起動手順も……
+####Operation check
+
+    sudo /etc/init.d/ofp-ofc-ryu start
+    tail -f /var/log/ofpm/of-patch-manager.log  
+
+Check the following message is output:  
+
+    <ログ内容を記載>  
