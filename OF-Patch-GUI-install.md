@@ -16,5 +16,12 @@ Edit as follows:
 
     var OFPM_URL = "http://localhost:18080/ofpm";  
 
+####Operation check
 
-★バージョン情報をログで確認する（正常性確認）
+`tail -f /var/log/`
+★ログファイルの場所がわからないので確認する  
+　ブラウザのコンソールから確認？  
+
+Check  the following message is output:  
+
+    <ログ内容を記載>  
