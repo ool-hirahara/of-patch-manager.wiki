@@ -1,8 +1,7 @@
-
 ![OF-Pache_tutorial_NW構成](https://lh4.googleusercontent.com/6lzgEVmjzkT--AXQPocrGR1j470_CTqk6BDfNdn6I-39zc2QBdbnTF1zKJ3jArlp1BJuziEMKflKZcw=w1240-h551-rw)
 
-図はOF-Patchを用いた構成例を示しています。  
-チュートリアルでは、図のような構成を作成します。
+（図はOF-Patchを用いた構成例を示しています。  
+チュートリアルでは、図のような構成を作成します。）
 
 This figure shows OF-Patch configuration example.  
 In this tutorial, we make the same configuration as this figure.
@@ -11,8 +10,10 @@ In this tutorial, we make the same configuration as this figure.
 
 ##Install mininet  
 
-OpenFlowコントローラを使った環境構成のために、  
-mininetをインストールします。  
+You need mininet to use OpenFlow controller.  
+
+（OpenFlowコントローラを使った環境構成のために、  
+mininetをインストールします。）  
 
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
@@ -20,11 +21,11 @@ mininetをインストールします。
 ##Run mininet
 
 ※ファイルパスは暫定  
-以下のコマンドでmininetを起動します。  
+You will start the mininet with the following command.
 
     sudo python /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/mininet_3sw4host_topo.py  
 
-このように出力されれば成功です。  
+Check the following message is output:  
 
     *** Configuring hosts
     host1 host2 host3 host4 
@@ -45,8 +46,11 @@ mininetをインストールします。
 
 ##Database settings  
 
-図と同様の構成を作るため、REST APIによりデータベースに情報を登録します。  
-登録のためのツールは以下のディレクトリにあります。  
+Register the device information in the database by the REST API.  
+Use the following script file:
+
+（図と同様の構成を作るため、REST APIによりデータベースに情報を登録します。  
+　登録のためのツールは以下のディレクトリにあります。 ）
 
 `cd /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/`  
 
@@ -80,7 +84,7 @@ APIの詳細については[[Port]]のページを参照してください。
 
 
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth1','portNumber':1,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/spine1"  
-    curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth2','portNumber':2,'band':'10Gbps'}" "http://<>:18080/ofpm/device_mng/port/spine1"  
+    curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth2','portNumber':2,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/spine1"  
     
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'leaf1-eth1','portNumber':1,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/leaf1"  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'leaf1-eth2','portNumber':2,'band':'1Gbps'}" "http://localhost:18080/ofpm/device_mng/port/leaf1"  
