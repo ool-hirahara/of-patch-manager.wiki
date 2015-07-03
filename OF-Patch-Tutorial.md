@@ -1,4 +1,8 @@
 
+register_connection_information.sh  
+register_devices.sh  
+register_ports.sh  
+
 ![OF-Pache_tutorial_NW構成](https://lh4.googleusercontent.com/6lzgEVmjzkT--AXQPocrGR1j470_CTqk6BDfNdn6I-39zc2QBdbnTF1zKJ3jArlp1BJuziEMKflKZcw=w1240-h551-rw)
 
 図はOF-Patchを用いた構成例を示しています。
@@ -219,5 +223,4 @@ GUI上で接続したいポート同士をクリックします。
     From 10.0.80.1 icmp_seq=9 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=10 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=11 Destination Host Unreachable
-
 
