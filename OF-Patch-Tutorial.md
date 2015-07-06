@@ -1,8 +1,9 @@
 ![OF-Pache_tutorial_NW構成](https://lh4.googleusercontent.com/6lzgEVmjzkT--AXQPocrGR1j470_CTqk6BDfNdn6I-39zc2QBdbnTF1zKJ3jArlp1BJuziEMKflKZcw=w1240-h551-rw)
 
+<!-- 
 （図はOF-Patchを用いた構成例を示しています。  
 チュートリアルでは、図のような構成を作成します。）
-
+-->
 This figure shows OF-Patch configuration example.  
 In this tutorial, we make the same configuration as this figure.
 
@@ -11,16 +12,15 @@ In this tutorial, we make the same configuration as this figure.
 ##Install mininet  
 
 You need mininet to use OpenFlow controller.  
-
+<!--
 （OpenFlowコントローラを使った環境構成のために、  
 mininetをインストールします。）  
-
+-->
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
 
 ##Run mininet
 
-※ファイルパスは暫定  
 You will start the mininet with the following command.
 
     sudo python /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/mininet_3sw4host_topo.py  
@@ -48,25 +48,27 @@ Check the following message is output:
 
 Register the device information in the database by the REST API.  
 Use the following script file:
-
+<!--
 （図と同様の構成を作るため、REST APIによりデータベースに情報を登録します。  
 　登録のためのツールは以下のディレクトリにあります。 ）
-
+-->
 `cd /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/`  
 
 ####Register Device  
 
-図の中のホスト、スイッチのようなデバイスを登録します。  
 We will register the devices information as a previous figure.
+<!--
+（図の中のホスト、スイッチのようなデバイスを登録します。）  
+-->
 
 `./register_devices.sh`  
 
 Note:The content was as follows.
 See [[Device_mng]] for more information.  
-
+<!--
 （Note:シェルの内容は以下のようになっています。  
 　APIの詳細については[[Device_mng]]  のページを参照してください。）  
-
+-->
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'spine1','deviceType':'Spine','datapathId':'0000001432086945','ofcIp':'localhost:28080'}" "http://localhost:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'leaf1','deviceType':'Leaf','datapathId':'0000d6611643814c','ofcIp':'localhost:28080'}" "http://localhost:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'leaf2','deviceType':'Leaf','datapathId':'0000463203ebe642','ofcIp':'localhost:28080'}" "http://localhost:18080/ofpm/device_mng/"  
@@ -76,18 +78,18 @@ See [[Device_mng]] for more information.
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'host4','deviceType':'Server','datapathId':'','ofcIp':''}" "http://localhost:18080/ofpm/device_mng/"  
 
 ####Register Port  
-
+<!--
 各デバイスが持っているポート情報を登録します。  
 We will register the port of each devices.  
-
+-->
 `./register_ports.sh`  
 
 Note:The content was as follows.
 See [[Port]] for more information.  
-
+<!--
 （Note:シェルの内容は以下のようになっています。  
 　APIの詳細については[[Port]]のページを参照してください。）  
-
+-->
 
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth1','portNumber':1,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/spine1"  
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth2','portNumber':2,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/spine1"  
@@ -106,17 +108,19 @@ See [[Port]] for more information.
 
 ####Register Connection Information  
 
-先ほど登録したデバイスのポートの接続情報を登録します。  
 We will register the connection information for the port of the registered device.　　
+<!--
+（先ほど登録したデバイスのポートの接続情報を登録します。）  
+-->
 
 `./register_connection_information.sh`  
 
 Note:The content was as follows.
 See [[Connect]] for more information.  
-
+<!--
 （Note:シェルの内容は以下のようになっています。  
 　APIの詳細については[[Connect]]のページを参照してください。  
-
+-->
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf1','portName':'leaf1-eth1'},{'deviceName':'spine1','portName':'spine1-eth1'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf2','portName':'leaf2-eth1'},{'deviceName':'spine1','portName':'spine1-eth2'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host1','portName':'host1-eth0'},{'deviceName':'leaf1','portName':'leaf1-eth2'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
@@ -125,24 +129,25 @@ See [[Connect]] for more information.
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host4','portName':'host4-eth0'},{'deviceName':'leaf2','portName':'leaf2-eth3'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
 
 Database setting is now complete.  
+<!--
 （これでデータベースへの設定は完了です。）  
-
+-->
 ##Verification
 
 ![GUI_初期状態](https://drive.google.com/a/okinawaopenlabs.org/file/d/0B7_zZFRGsaYRTGpGVmhocmltMVk/edit)
 
 This is OF-Patch GUI.  
 Host and port information that you just registered has been output.  
-
+<!--
 （図はOF-PatchのGUIです。  
 　先ほど登録したホストとポート情報が出力されています。）
-
+-->
 We try to check the flow table of the leaf and spine from mininet.  
 Not registed anything to the flow table.  
-
+<!--
 （mininetからleafとspineのフロー情報を確認してみます。  
 　まだフローは入っていない状態です。）  
-
+-->
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
     OFPST_FLOW reply (OF1.3) (xid=0x2):
@@ -156,13 +161,15 @@ Not registed anything to the flow table.
     
 
 Note:When checking flow table, you must specify "OpenFlow 13".
+<!--
 （Note:フロー情報を確認する際はOpenFlow13を指定する必要があることに注意してください。）  
-
+-->
 Try ping from host1 to host4.
 It does not succeed.
+<!--
 （ホスト1からホスト4へpingを打ってみます。  
 　通りません。）
-
+-->
     mininet> host1 ping host4
     PING 10.0.80.4 (10.0.80.4) 56(84) bytes of data.
     From 10.0.80.1 icmp_seq=1 Destination Host Unreachable
@@ -176,24 +183,26 @@ It does not succeed.
     
 ![GUI_接続前](https://lh3.googleusercontent.com/bLXeCkucSQ4KvyyeG1moDbK_0Sf2OqhndDyADR5bdeSzskARFrOvonSuE37dUp3yq42hd5CcFAmnzHA=w1315-h836-rw)
 
-Click each other port you want to connect on the GUI.
-You get a confirmation screen, click OK.
+Click each other port you want to connect on the GUI.  
+You get a confirmation screen, click OK.  
 After that, click the "commit" button in the upper left.
-
+<!--
 （GUI上で接続したいポート同士をクリックします。  
 　確認画面が出たら、OKをクリックします。  
 　この後、左上の「commit」ボタンをクリックします。）  
-
+-->
 ![GUI_接続後](https://lh4.googleusercontent.com/kUi2uKHiZ-mQYdk09ZVHqC2iG346kak6yN35WZEiyVq8vOB572xLLbLZvVBFDovRuF-siKULt8gSRcQ=w1315-h836-rw)
 
 Please make sure that the "Success" is displayed.
+<!--
 （「Success」が表示されたら成功です。）  
-
+-->
 Try ping from host1 to host4 again.
 It does success.  
+<!--
 （ここで、ふたたびhost1からhost4にpingを打ちます。  
 　今度はpingが通りました。  ）
-
+-->
     mininet> host1 ping host4
     PING 10.0.80.4 (10.0.80.4) 56(84) bytes of data.
     From 10.0.80.1 icmp_seq=1 Destination Host Unreachable
@@ -207,8 +216,9 @@ It does success.
 
 Try to check the flow table of the leaf and spine from mininet,  
 We are able to see flow entry in flow table.  
+<!--
 （フローを確認すると、フローが入っていることが確認できます。）  
-
+-->
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
     OFPST_FLOW reply (OF1.3) (xid=0x2):
@@ -239,16 +249,16 @@ We are able to see flow entry in flow table.
 In order to cut the connection, click the line connecting the port.  
 You get a confirmation screen, click OK.  
 After that, click the "commit" button in the upper left.  
-
+<!--
 （ポートの接続を切ります。  
 　接続を切るためには、ポートを結ぶ線をクリックします。  
 　確認画面が出たら、OKをクリックします。  
 　この後、左上の「commit」ボタンをクリックします。）  
-
+-->
 If you check the flow, it is off what had been previously registered.  
-
+<!--
 （フローを確認すると、先ほど登録されていたものが消えています。）  
-
+-->
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
     OFPST_FLOW reply (OF1.3) (xid=0x2):
@@ -265,9 +275,9 @@ If you check the flow, it is off what had been previously registered.
 
 Try ping from host1 to host4.  
 It does not succeed.  
-
+<!--
 また、pingも不通となりました。  
-
+-->
     mininet> host1 ping host4
     PING 10.0.80.4 (10.0.80.4) 56(84) bytes of data.
     From 10.0.80.1 icmp_seq=9 Destination Host Unreachable
