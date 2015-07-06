@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng/connectedPort`
+`htttp://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/connectedPort`
 
 
 * * *
@@ -33,7 +33,7 @@
 |  ofpFlag|未使用|
 |  deviceName|デバイス名|
 |  deviceType|デバイスタイプ|
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |message|HTTPメッセージ|エラーメッセージが確認される|
 
 * * *
