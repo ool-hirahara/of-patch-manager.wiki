@@ -3,7 +3,7 @@
 
 - - -
 #####URI  
-`http://<OFMサーバIP>:<ポート>/ofpm/logical_topology`  
+`http://<OF-Patch Manager IP address>:<port>/ofpm/logical_topology`  
 
 * * *
 #####Method
@@ -124,14 +124,14 @@
 |　links|||
 |　　deviceName|||
 |　　portNumber|||
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response（PUT）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
