@@ -7,10 +7,10 @@ We can build a single large switch by combining plural OpenFlow switch.
 
 ##System requirements
 
-####OS
+####Computer operating systems
 * Ubuntu14.04(64bit)  
 
-####Browser
+####Browsers
 * Google Chrome  
 
 ####Dependency package
