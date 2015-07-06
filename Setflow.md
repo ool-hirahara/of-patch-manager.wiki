@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`http://<<OF-Patch Manager IP address>>:<port>/ofpm/device_mng/setFlow`  
+`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/setFlow`  
 
 * * *
 #####Method
