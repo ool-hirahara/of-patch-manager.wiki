@@ -1,4 +1,4 @@
-![OF-Pache_tutorial_NW構成](https://lh4.googleusercontent.com/6lzgEVmjzkT--AXQPocrGR1j470_CTqk6BDfNdn6I-39zc2QBdbnTF1zKJ3jArlp1BJuziEMKflKZcw=w1240-h551-rw)
+![OF-Pache_tutorial_NW構成](https://drive.google.com/open?id=0B7_zZFRGsaYReHI0VHlEMWlNVEk)
 
 <!-- 
 （図はOF-Patchを用いた構成例を示しています。  
