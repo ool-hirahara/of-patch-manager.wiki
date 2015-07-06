@@ -24,4 +24,3 @@
 * [[Initflow]]
 * [[Connect]]
 * [[Disconnect]]
-* [[(Status & Message)]]
