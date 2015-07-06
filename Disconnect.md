@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`http://<OFMサーバIP>:<ポート>/ofpm/device_mng/disconnect`  
+`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/disconnect`  
 
 * * *
 #####Method
@@ -53,7 +53,7 @@
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |nessage|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
