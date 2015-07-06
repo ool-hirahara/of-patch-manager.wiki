@@ -119,7 +119,7 @@ APIの詳細については[[Connect]]のページを参照してください。
 
 ##Verification
 
-![GUI_初期状態](https://lh5.googleusercontent.com/flKO3UnHYa5ToyhYjlIfshD3wuUfPxi3usmRGjsdNSUDpbuBQt_tO22cBUixDjPduOKyEFY_280U1h0=w1315-h836-rw)
+![GUI_初期状態](https://drive.google.com/a/okinawaopenlabs.org/file/d/0B7_zZFRGsaYRTGpGVmhocmltMVk/edit)
 
 図はOF-PatchのGUIです。  
 先ほど登録したホストとポート情報が出力されています。
@@ -235,4 +235,3 @@ GUI上で接続したいポート同士をクリックします。
     From 10.0.80.1 icmp_seq=9 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=10 Destination Host Unreachable
     From 10.0.80.1 icmp_seq=11 Destination Host Unreachable
-
