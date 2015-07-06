@@ -39,4 +39,3 @@ For details, please refer to the following installation pages.
 * [[Initflow]]
 * [[Connect]]
 * [[Disconnect]]
-* [[(Status & Message)]]
