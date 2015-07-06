@@ -61,8 +61,11 @@ We will register the devices information as a previous figure.
 
 `./register_devices.sh`  
 
-Note:シェルの内容は以下のようになっています。  
-APIの詳細については[[Device_mng]]  のページを参照してください。  
+Note:The content was as follows.
+See [[Device_mng]] for more information.  
+
+（Note:シェルの内容は以下のようになっています。  
+　APIの詳細については[[Device_mng]]  のページを参照してください。）  
 
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'spine1','deviceType':'Spine','datapathId':'0000001432086945','ofcIp':'localhost:28080'}" "http://localhost:18080/ofpm/device_mng/"  
     curl -X POST -H "Content-Type:application/json" -d "{'deviceName':'leaf1','deviceType':'Leaf','datapathId':'0000d6611643814c','ofcIp':'localhost:28080'}" "http://localhost:18080/ofpm/device_mng/"  
@@ -79,8 +82,11 @@ We will register the port of each devices.
 
 `./register_ports.sh`  
 
-Note:シェルの内容は以下のようになっています。  
-APIの詳細については[[Port]]のページを参照してください。  
+Note:The content was as follows.
+See [[Port]] for more information.  
+
+（Note:シェルの内容は以下のようになっています。  
+　APIの詳細については[[Port]]のページを参照してください。）  
 
 
     curl -X POST -H "Content-Type:application/json" -d "{'portName':'spine1-eth1','portNumber':1,'band':'10Gbps'}" "http://localhost:18080/ofpm/device_mng/port/spine1"  
@@ -105,8 +111,11 @@ We will register the connection information for the port of the registered devic
 
 `./register_connection_information.sh`  
 
-Note:シェルの内容は以下のようになっています。  
-APIの詳細については[[Connect]]のページを参照してください。  
+Note:The content was as follows.
+See [[Connect]] for more information.  
+
+（Note:シェルの内容は以下のようになっています。  
+　APIの詳細については[[Connect]]のページを参照してください。  
 
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf1','portName':'leaf1-eth1'},{'deviceName':'spine1','portName':'spine1-eth1'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'10240','link':[{'deviceName':'leaf2','portName':'leaf2-eth1'},{'deviceName':'spine1','portName':'spine1-eth2'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
@@ -115,17 +124,24 @@ APIの詳細については[[Connect]]のページを参照してください。
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host3','portName':'host3-eth0'},{'deviceName':'leaf2','portName':'leaf2-eth2'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
     curl -X POST -H "Content-Type:application/json" -d "{'links':[{'band':'1024','link':[{'deviceName':'host4','portName':'host4-eth0'},{'deviceName':'leaf2','portName':'leaf2-eth3'}]}]}" "http://localhost:18080/ofpm/physical_topology/connect"  
 
-これでデータベースへの設定は完了です。  
+Database setting is now complete.  
+（これでデータベースへの設定は完了です。）  
 
 ##Verification
 
 ![GUI_初期状態](https://drive.google.com/a/okinawaopenlabs.org/file/d/0B7_zZFRGsaYRTGpGVmhocmltMVk/edit)
 
-図はOF-PatchのGUIです。  
-先ほど登録したホストとポート情報が出力されています。
+This is OF-Patch GUI.  
+Host and port information that you just registered has been output.  
 
-mininetからOVSのフロー情報を確認してみます。  
-まだフローは入っていない状態です。  
+（図はOF-PatchのGUIです。  
+　先ほど登録したホストとポート情報が出力されています。）
+
+We try to check the flow table of the leaf and spine from mininet.  
+Not registed anything to the flow table.  
+
+（mininetからleafとspineのフロー情報を確認してみます。  
+　まだフローは入っていない状態です。）  
 
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
@@ -138,10 +154,14 @@ mininetからOVSのフロー情報を確認してみます。
     OFPST_FLOW reply (OF1.3) (xid=0x2):
      cookie=0x0, duration=33.747s, table=0, n_packets=23, n_bytes=1806, priority=200 actions=drop
     
-Note:フロー情報を確認する際はOpenFlow13を指定する必要があることに注意してください。
 
-ホスト1からホスト4へpingを打ってみます。  
-通りません。
+Note:When checking flow table, you must specify "OpenFlow 13".
+（Note:フロー情報を確認する際はOpenFlow13を指定する必要があることに注意してください。）  
+
+Try ping from host1 to host4.
+It does not succeed.
+（ホスト1からホスト4へpingを打ってみます。  
+　通りません。）
 
     mininet> host1 ping host4
     PING 10.0.80.4 (10.0.80.4) 56(84) bytes of data.
@@ -156,16 +176,23 @@ Note:フロー情報を確認する際はOpenFlow13を指定する必要があ�
     
 ![GUI_接続前](https://lh3.googleusercontent.com/bLXeCkucSQ4KvyyeG1moDbK_0Sf2OqhndDyADR5bdeSzskARFrOvonSuE37dUp3yq42hd5CcFAmnzHA=w1315-h836-rw)
 
-GUI上で接続したいポート同士をクリックします。  
-確認画面が出たら、OKをクリックします。  
-この後、左上の「commit」ボタンをクリックします。  
+Click each other port you want to connect on the GUI.
+You get a confirmation screen, click OK.
+After that, click the "commit" button in the upper left.
+
+（GUI上で接続したいポート同士をクリックします。  
+　確認画面が出たら、OKをクリックします。  
+　この後、左上の「commit」ボタンをクリックします。）  
 
 ![GUI_接続後](https://lh4.googleusercontent.com/kUi2uKHiZ-mQYdk09ZVHqC2iG346kak6yN35WZEiyVq8vOB572xLLbLZvVBFDovRuF-siKULt8gSRcQ=w1315-h836-rw)
 
-「Success.」が表示されたら成功です。  
+Please make sure that the "Success" is displayed.
+（「Success」が表示されたら成功です。）  
 
-ここで、ふたたびhost1からhost4にpingを打ちます。  
-今度はpingが通りました。  
+Try ping from host1 to host4 again.
+It does success.  
+（ここで、ふたたびhost1からhost4にpingを打ちます。  
+　今度はpingが通りました。  ）
 
     mininet> host1 ping host4
     PING 10.0.80.4 (10.0.80.4) 56(84) bytes of data.
@@ -178,7 +205,9 @@ GUI上で接続したいポート同士をクリックします。
     64 bytes from 10.0.80.1: icmp_seq=8 ttl=64 time=0.053 ms
     64 bytes from 10.0.80.1: icmp_seq=9 ttl=64 time=0.053 ms
 
-フローを確認すると、フローが入っていることが確認できます。  
+Try to check the flow table of the leaf and spine from mininet,  
+We are able to see flow entry in flow table.  
+（フローを確認すると、フローが入っていることが確認できます。）  
 
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
@@ -207,12 +236,18 @@ GUI上で接続したいポート同士をクリックします。
 
 ![GUI_切断前](https://lh4.googleusercontent.com/O5BDF-BCE7DPfaNjOUDkzVNT7n7TIZQw_tqjz0GiJPzWoIHnukva3Wr4U4t8Uuwu88ILh1lrO8P46Pg=w1315-h836-rw)
 
-ポートの接続を切ります。  
-接続を切るためには、ポートを結ぶ線をクリックします。  
-確認画面が出たら、OKをクリックします。  
-この後、左上の「commit」ボタンをクリックします。  
+In order to cut the connection, click the line connecting the port.  
+You get a confirmation screen, click OK.  
+After that, click the "commit" button in the upper left.  
 
-フローを確認すると、先ほど登録されていたものが消えています。  
+（ポートの接続を切ります。  
+　接続を切るためには、ポートを結ぶ線をクリックします。  
+　確認画面が出たら、OKをクリックします。  
+　この後、左上の「commit」ボタンをクリックします。）  
+
+If you check the flow, it is off what had been previously registered.  
+
+（フローを確認すると、先ほど登録されていたものが消えています。）  
 
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
@@ -227,6 +262,9 @@ GUI上で接続したいポート同士をクリックします。
     *** leaf2 ------------------------------------------------------------------------
     OFPST_FLOW reply (OF1.3) (xid=0x2):
      cookie=0x0, duration=23743.424s, table=0, n_packets=22, n_bytes=1728, priority=200 actions=drop
+
+Try ping from host1 to host4.  
+It does not succeed.  
 
 また、pingも不通となりました。  
 
