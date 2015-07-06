@@ -7,12 +7,20 @@ We can build a single large switch by combining plural OpenFlow switch.
 
 ##System requirements
 
-    OS:Ubuntu14.04(64bit)  
-    browser:Google Chrome  
-    python ver:2.7  
-    java ver:1.7  
-    Openflow:1.3
-    ryu:3.22  
+####OS
+* Ubuntu14.04(64bit)  
+
+####Browser
+* Google Chrome  
+
+####Dependency package
+* python ver:2.7  
+* java ver:1.7  
+* ryu:3.22  
+
+####Supported OpenFlow Protocol Versions
+* Openflow:1.3  
+
 
 For details, please refer to the following installation pages.  
 
