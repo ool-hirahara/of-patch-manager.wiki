@@ -134,7 +134,7 @@ Database setting is now complete.
 -->
 ##Verification
 
-![GUI_初期状態](https://drive.google.com/a/okinawaopenlabs.org/file/d/0B7_zZFRGsaYRTGpGVmhocmltMVk/edit)
+![GUI_初期状態](https://lh6.googleusercontent.com/OPtXDttrtackrTG03G1ZFGjrk2m2dpYqkG8S3N60ntqgcQ1Zq2tXW_5cQAMU98QNEasJL24FO6655eQ=w1286-h774-rw)
 
 This is OF-Patch GUI.  
 Host and port information that you just registered has been output.  
@@ -181,7 +181,7 @@ It does not succeed.
     pipe 3
 
     
-![GUI_接続前](https://lh3.googleusercontent.com/bLXeCkucSQ4KvyyeG1moDbK_0Sf2OqhndDyADR5bdeSzskARFrOvonSuE37dUp3yq42hd5CcFAmnzHA=w1315-h836-rw)
+![GUI_接続前](https://lh5.googleusercontent.com/pMi_3vgAF04X6HpE42_-UK_pmc-qfvluPv8_Tdg8I8ca5LdufvWgC5uIr6EIMqCwQVzFh0bDi6IsyBY=w1286-h774-rw)
 
 Click each other port you want to connect on the GUI.  
 You get a confirmation screen, click OK.  
@@ -191,7 +191,7 @@ After that, click the "commit" button in the upper left.
 　確認画面が出たら、OKをクリックします。  
 　この後、左上の「commit」ボタンをクリックします。）  
 -->
-![GUI_接続後](https://lh4.googleusercontent.com/kUi2uKHiZ-mQYdk09ZVHqC2iG346kak6yN35WZEiyVq8vOB572xLLbLZvVBFDovRuF-siKULt8gSRcQ=w1315-h836-rw)
+![GUI_接続後](https://lh6.googleusercontent.com/DVDWxoQsliZHLcMrjnd7GQZygxjslU25o4rgqGAiMHRkrTEW3I2Sy2MQUwAwwyrzSZMXjzPEoMHG8X8=w1286-h774-rw)
 
 Please make sure that the "Success" is displayed.
 <!--
@@ -244,7 +244,7 @@ We are able to see flow entry in flow table.
      cookie=0x0, duration=303.096s, table=0, n_packets=1, n_bytes=42, priority=400,in_port=3 actions=CONTROLLER:65535
      cookie=0x0, duration=23685.077s, table=0, n_packets=22, n_bytes=1728, priority=200 actions=drop
 
-![GUI_切断前](https://lh4.googleusercontent.com/O5BDF-BCE7DPfaNjOUDkzVNT7n7TIZQw_tqjz0GiJPzWoIHnukva3Wr4U4t8Uuwu88ILh1lrO8P46Pg=w1315-h836-rw)
+![GUI_切断前](https://lh5.googleusercontent.com/xr3ITN7Vj29Bs2EnSTA5FBgD9gSlZbl2xWoONsaJhX-87Qs5V8LNSv8rBpHhRrxVgSGvLd1EtlTSMkY=w1286-h774-rw)
 
 In order to cut the connection, click the line connecting the port.  
 You get a confirmation screen, click OK.  
