@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`htttp://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/connectedPort`
+`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/connectedPort`
 
 
 * * *
