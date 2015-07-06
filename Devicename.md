@@ -5,7 +5,7 @@
 - - -
 #####URI  
 
-`htttp://<OFMサーバIP>:<ポート>/ofpm/device_mng/{deviceName}`
+`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/{deviceName}`
 
 * * *
 #####Method
@@ -59,7 +59,7 @@
 |ofcIp|OF-Patch OpenFlow Controller IPアドレス||
 |deviceName|デバイス名||
 |deviceType|デバイスタイプ||
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |message|HTTPメッセージ|エラーメッセージが格納される。|
 
 
@@ -67,14 +67,14 @@
 #####Response（GET）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |message|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response（DELETE）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|応答される値については[別シート](https://github.com/ool-hirahara/of-patch-manager/wiki/%28Status-%26-Message%29)参照|
+|status|HTTPステータスコード||
 |message|HTTPメッセージ|エラーメッセージが格納される。|
 
 
