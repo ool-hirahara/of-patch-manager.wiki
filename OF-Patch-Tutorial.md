@@ -137,6 +137,12 @@ Database setting is now complete.
 -->
 ##Verification
 
+In your web browser, go to "*http://\<your_ip_address\>*".  
+
+Note:
+*\<your_ip_address\>* depends on the environment.  
+  
+  
 ![GUI_初期状態](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_1.png)
 
 This is OF-Patch GUI.  
