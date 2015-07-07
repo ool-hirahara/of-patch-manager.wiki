@@ -85,7 +85,7 @@ Note:
     sudo mkdir /var/lib/tomcat7/webapps/ofpm  
     sudo mv target/of-patch-manager.war /var/lib/tomcat7/webapps/ofpm/  
     cd /var/lib/tomcat7/webapps/ofpm/  
-    sudo jar xvf target/of-patch-manager.war  
+    sudo jar xvf of-patch-manager.war  
 
 ####Modify ofpm.properties
 `sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`  
