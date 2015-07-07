@@ -1,4 +1,4 @@
-![OF-Pache_tutorial_NW構成](https://lh6.googleusercontent.com/Abyl9XwMGiozFvX3NzPYcP3jmZoBsjjUL7bSMOpJmFTKTAUaUcwmIj-OQUL4Cmmd15WNgDFU0ZSF_tw=w1286-h774-rw)
+![OF-Pache_tutorial_NW構成](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/OF-Patch%20Stats.png)
 
 <!-- 
 （図はOF-Patchを用いた構成例を示しています。  
@@ -137,7 +137,7 @@ Database setting is now complete.
 -->
 ##Verification
 
-![GUI_初期状態](https://lh6.googleusercontent.com/OPtXDttrtackrTG03G1ZFGjrk2m2dpYqkG8S3N60ntqgcQ1Zq2tXW_5cQAMU98QNEasJL24FO6655eQ=w1286-h774-rw)
+![GUI_初期状態](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_1.png)
 
 This is OF-Patch GUI.  
 Host and port information that you just registered has been output.  
@@ -184,7 +184,7 @@ It does not succeed.
     pipe 3
 
     
-![GUI_接続前](https://lh5.googleusercontent.com/pMi_3vgAF04X6HpE42_-UK_pmc-qfvluPv8_Tdg8I8ca5LdufvWgC5uIr6EIMqCwQVzFh0bDi6IsyBY=w1286-h774-rw)
+![GUI_接続前](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_2.png)
 
 Click each other port you want to connect on the GUI.  
 You get a confirmation screen, click OK.  
@@ -194,7 +194,7 @@ After that, click the "commit" button in the upper left.
 　確認画面が出たら、OKをクリックします。  
 　この後、左上の「commit」ボタンをクリックします。）  
 -->
-![GUI_接続後](https://lh6.googleusercontent.com/DVDWxoQsliZHLcMrjnd7GQZygxjslU25o4rgqGAiMHRkrTEW3I2Sy2MQUwAwwyrzSZMXjzPEoMHG8X8=w1286-h774-rw)
+![GUI_接続後](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_3.png)
 
 Please make sure that the "Success" is displayed.
 <!--
@@ -247,7 +247,7 @@ We are able to see flow entry in flow table.
      cookie=0x0, duration=303.096s, table=0, n_packets=1, n_bytes=42, priority=400,in_port=3 actions=CONTROLLER:65535
      cookie=0x0, duration=23685.077s, table=0, n_packets=22, n_bytes=1728, priority=200 actions=drop
 
-![GUI_切断前](https://lh5.googleusercontent.com/xr3ITN7Vj29Bs2EnSTA5FBgD9gSlZbl2xWoONsaJhX-87Qs5V8LNSv8rBpHhRrxVgSGvLd1EtlTSMkY=w1286-h774-rw)
+![GUI_切断前](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_4.png)
 
 In order to cut the connection, click the line connecting the port.  
 You get a confirmation screen, click OK.  
