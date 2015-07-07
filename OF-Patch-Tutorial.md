@@ -63,7 +63,7 @@ We will register the devices information as a previous figure.
 
 `./register_devices.sh`  
 
-Note:
+Note:  
 The content was as follows.  
 See [[Device_mng]] for more information.  
 <!--
@@ -85,7 +85,7 @@ We will register the port of each devices.
 -->
 `./register_ports.sh`  
 
-Note:
+Note:  
 The content was as follows.  
 See [[Port]] for more information.  
 <!--
@@ -117,7 +117,7 @@ We will register the connection information for the port of the registered devic
 
 `./register_connection_information.sh`  
 
-Note:
+Note:  
 The content was as follows.  
 See [[Connect]] for more information.  
 <!--
