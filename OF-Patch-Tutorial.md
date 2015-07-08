@@ -139,7 +139,7 @@ Database setting is now complete.
 
 In your web browser, go to "*http://\<your_ip_address\>*".  
 
-Note:
+Note:  
 *\<your_ip_address\>* depends on the environment.  
   
   
