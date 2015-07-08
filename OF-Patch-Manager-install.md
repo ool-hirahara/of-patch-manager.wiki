@@ -36,7 +36,7 @@ Add the following line in "\<users\>" section.
     <user name="admin" password="admin" resources="*"/>  
 
 Note:  
-You can use another name ***"admin"*** and password ***"admin"***.
+You can use another name ***"admin"*** and password ***"admin"***.  
 If you changed it, you should use same parameter in "ofpm.properties".
 
 ####Modify init file
