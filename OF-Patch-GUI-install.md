@@ -18,10 +18,14 @@ Edit as follows:
 
 ####Operation check
 
-`tail -f /var/log/`  
-★ログファイルの場所がわからないので確認する  
-　ブラウザのコンソールから確認？  
+In your web browser, go to "*http://\<your_ip_address\>*".  
+
+Note:  
+*\<your_ip_address\>* depends on the environment.  
 
 Check  the following message is output:  
 
-    <ログ内容を記載>  
+    OF-PATCH :DEBUG  : OF-Patch GUI VERSION = x.x.x  
+
+Note:  
+**x.x.x** is current OF-Patch GUI version.  
