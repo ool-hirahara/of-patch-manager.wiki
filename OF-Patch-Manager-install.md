@@ -149,11 +149,13 @@ Edit as follows:
 
 ####Operation check
 
-
 `curl -X GET -H "Content-Type:application/json" "http://localhost:18080/ofpm/device_mng/"`
 
-`tail -f /var/log/ofpm/of-patch-manager.log`
+`grep version /var/log/ofpm/of-patch-manager.log`
 
 Check  the following message is output:  
 
-      
+    [DEBUG] DeviceBusinessImpl - OF-Patch manager version = x.x.x  
+
+Note:  
+**x.x.x** is current OF-Patch manager version.        
