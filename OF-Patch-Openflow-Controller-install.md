@@ -66,7 +66,7 @@ Edit as follows:
 ####Operation check
 
     sudo /etc/init.d/ofp-ofc-ryu start
-   grep VERSION /var/log/ofp-ofc-ryu/ofc.log    
+    grep VERSION /var/log/ofp-ofc-ryu/ofc.log  
 
 Check the following message is output:  
 
