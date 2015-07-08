@@ -17,7 +17,7 @@ Edit as follows:
     var OFPM_URL = "http://<your_ip_address>:18080/ofpm";  
 
 Note:  
-*<your_ip_address>* depends on the environment.
+*¥<your_ip_address>¥* depends on the environment.
 
 ####Operation check
 
