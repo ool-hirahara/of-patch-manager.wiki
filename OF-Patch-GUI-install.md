@@ -26,9 +26,10 @@ In your web browser, go to "*http://\<your_ip_address\>*".
 Note:  
 *\<your_ip_address\>* depends on the environment.  
 
-Check  the following message is output:  
+Open the console log screen, and check the following message is output:  
 
     OF-PATCH :DEBUG  : OF-Patch GUI VERSION = x.x.x  
 
 Note:  
-**x.x.x** is current OF-Patch GUI version.  
+* **x.x.x** is current OF-Patch GUI version.  
+* [How to open the console log window](https://developer.chrome.com/devtools/docs/console) 
