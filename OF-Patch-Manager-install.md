@@ -9,6 +9,12 @@
 
 `sudo apt-get install apache2`
 
+####Download OF-Patch sources
+
+    cd /tmp  
+    git clone git://github.com/of-patch  
+
+
 ##Set up OrientDB
 Download OrientDB from http://orientdb.com/ .
 
@@ -52,9 +58,6 @@ Edit as follows:
     sudo -u $ORIENTDB_USER sh -c "cd \"$ORIENTDB_DIR/bin\"; /usr/bin/nohup ./shutdown.sh 1>>../log/orientdb.log 2>>../log/orientdb.err &"  
 
 ####Set up OrientDB
-
-    cd /tmp
-    git clone git://github.com/of-patch-manager
 
     sudo /etc/init.d/orientdb.sh start  
     sudo /etc/init.d/orientdb.sh status  
