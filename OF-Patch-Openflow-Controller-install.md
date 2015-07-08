@@ -66,11 +66,11 @@ Edit as follows:
 ####Operation check
 
     sudo /etc/init.d/ofp-ofc-ryu start
-    grep VERSION /var/log/ofpm/of-patch-manager.log  
+   grep VERSION /var/log/ofp-ofc-ryu/ofc.log    
 
 Check the following message is output:  
 
     [DEBUG]  OF-PATCH CONTROLLER VERSION = x.x.x  
 
 Note:  
-**x.x.x** is current OF-Patch OpenFlow controller version.  
+**x.x.x** is current OF-Patch Openflow controller version.  
