@@ -156,9 +156,8 @@ Edit as follows:
 
 ####Operation check
 
-`curl -X GET -H "Content-Type:application/json" "http://localhost:18080/ofpm/device_mng/"`
-
-`grep version /var/log/ofpm/of-patch-manager.log`
+    curl -X GET -H "Content-Type:application/json" "http://localhost:18080/ofpm/device_mng/"  
+    grep version /var/log/ofpm/of-patch-manager.log  
 
 Check  the following message is output:  
 
