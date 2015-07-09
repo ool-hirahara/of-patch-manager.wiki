@@ -5,7 +5,6 @@
 ####Install ryu  
 
     sudo apt-get install python-pip  
-    sudo apt-get install git  
     sudo apt-get install libxml2-dev libxslt-dev python-dev zlib1g-dev  
     sudo pip install lxml  
     sudo pip install paramiko
@@ -15,10 +14,6 @@
 ####Operation check  
 
     ryu-manager --version  
-
-####Getting source  
-
-    git clone git://github.com/osrg/ryu.git  
 
 ####Install package(for OFC)  
 
