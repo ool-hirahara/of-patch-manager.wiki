@@ -9,6 +9,10 @@
 
 `sudo apt-get install apache2`
 
+####Install java
+
+`sudo apt-get install openjdk-7-jdk`  
+
 ####Download OF-Patch sources
 
     cd /tmp  
@@ -96,7 +100,7 @@ Note:
 Edit as follows:  
 
     db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch  
-    db.driver=org.okinawaopenlabs.orientdb.drivers.OrientJdbcDriver  
+    db.driver=com.orientechnologies.orient.jdbc.OrientJdbcDriver  
     db.user=admin  
     db.password=admin  
 
