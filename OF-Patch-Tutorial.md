@@ -16,6 +16,7 @@ You need mininet to use OpenFlow controller.
 （OpenFlowコントローラを使った環境構成のために、  
 mininetをインストールします。）  
 -->
+    cd /tmp  
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
 
@@ -23,7 +24,10 @@ mininetをインストールします。）
 
 You will start the mininet with the following command.
 
-    sudo python /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/mininet_3sw4host_topo.py  
+    mkdir ~/mininet
+    mv /tmp/of-patch-openflow-controller/ofp_ofc_ryu/tools/mininet_3sw4host_topo.py ~/mininet
+    cd ~/mininet  
+    sudo python mininet_3sw4host_topo.py  
 
 Check the following message is output:  
 
