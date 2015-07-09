@@ -116,7 +116,7 @@ Note:
 
 Create "ofpm.conf" as follows:
 
-`sudo vi /etc/apache2/site-available/ofpm.conf`  
+`sudo vi /etc/apache2/sites-available/ofpm.conf`  
 
       Listen 18080  
       <VirtualHost *:18080>  
